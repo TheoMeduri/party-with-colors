@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Party with Colors</title>
+</head>
+<body>
+  <div id="smooth-wrapper">
+    <div id="smooth-content">
+
+      <!-- <header class="site-header">
+        <div class="container header-inner">
+          <a class="brand" href="./" aria-label="Voltar para o início">
+            <span class="brand-mark">TM.</span>
+          </a>
+
+          <a class="logo" href="./" aria-label="Logo">
+            <img src="./images/logo.svg" alt="Logo" />
+          </a>
+        </div>
+      </header> -->
+
+      <main class="main">
+        <section class="hero">
+  <div class="container hero-grid">
+
+    <!-- ESQUERDA -->
+    <div class="hero-copy">
+      <p class="badge">
+        <i data-lucide="sparkles"></i>
+        Festa por cores
+      </p>
+
+      <h1>Todo mundo recebe uma cor. E tudo gira em torno dela.</h1>
+
+      <p class="lead">
+        Você sorteia a cor do participante (ou da dupla/casal) e ele entra no jogo:
+        <strong>roupa, comida, bebida, acessórios</strong> — tudo no tema da cor.
+      </p>
+
+      <div class="hero-points">
+        <div class="point"><i data-lucide="shirt"></i><span>Look na cor</span></div>
+        <div class="point"><i data-lucide="utensils-crossed"></i><span>Comida & bebida</span></div>
+        <div class="point"><i data-lucide="party-popper"></i><span>Decoração & vibe</span></div>
+        <div class="point"><i data-lucide="camera"></i><span>Foto por cor</span></div>
+      </div>
+
+      <div class="hero-actions">
+        <a class="scroll-cta" href="#sortear">
+          <i data-lucide="arrow-down"></i>
+          <span>Sortear agora</span>
+        </a>
+
+        <div class="mini-note">
+          <i data-lucide="link-2"></i>
+          <span>Depois de sortear, clique em <strong>Salvar cor</strong> para gerar um link.</span>
+        </div>
+      </div>
+
+      <div class="how">
+        <h3>Como funciona</h3>
+        <div class="how-grid">
+          <div class="how-card">
+            <i data-lucide="users"></i>
+            <div>
+              <strong>1) Escolha o tipo</strong>
+              <div class="muted">Individual, dupla ou casal.</div>
+            </div>
+          </div>
+          <div class="how-card">
+            <i data-lucide="type"></i>
+            <div>
+              <strong>2) Digite os nomes</strong>
+              <div class="muted">A cor é gerada a partir dos nomes.</div>
+            </div>
+          </div>
+          <div class="how-card">
+            <i data-lucide="dice-6"></i>
+            <div>
+              <strong>3) Sorteie a cor</strong>
+              <div class="muted">A cor aparece no card com HEX.</div>
+            </div>
+          </div>
+          <div class="how-card">
+            <i data-lucide="save"></i>
+            <div>
+              <strong>4) Salve e compartilhe</strong>
+              <div class="muted">Gera um link permanente pra voltar.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DIREITA -->
+    <aside class="hero-side" aria-label="Info extra">
+      <div class="side-card big">
+        <div class="side-top">
+          <div class="mini-chip"><i data-lucide="dice-5"></i><span>Sorteio rápido</span></div>
+          <div class="mini-chip"><i data-lucide="link-2"></i><span>Link permanente</span></div>
+        </div>
+
+        <p class="muted" style="margin-top:10px;">
+          Exemplo de como fica o resultado:
+        </p>
+
+        <div class="example">
+          <div class="example-color" style="background:#6D4CFF;">
+            <span class="example-hex">#6D4CFF</span>
+          </div>
+          <div class="example-meta">
+            <div class="example-name">Roxo Neon</div>
+            <div class="example-sub">“A + J” (exemplo)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="side-card">
+        <h3>Regras rápidas</h3>
+        <ul class="rules">
+          <li><i data-lucide="check-circle-2"></i><span>1 item obrigatório na cor (roupa ou acessório).</span></li>
+          <li><i data-lucide="check-circle-2"></i><span>1 comida/bebida na cor (vale improviso).</span></li>
+          <li><i data-lucide="check-circle-2"></i><span>Detalhes contam: copo, esmalte, boné, etc.</span></li>
+          <li><i data-lucide="check-circle-2"></i><span>Foto por cor = obrigatório (fica muito bom).</span></li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <h3>Ideias por cor</h3>
+        <div class="ideas">
+          <span class="pill">Roxo → uva / açaí</span>
+          <span class="pill">Azul → gelatina</span>
+          <span class="pill">Verde → limão</span>
+          <span class="pill">Amarelo → milho</span>
+          <span class="pill">Rosa → morango</span>
+          <span class="pill">Laranja → laranja / cenoura</span>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+<section id="festa" class="section">
+  <div class="container">
+    <div class="section-head">
+      <h2>Festa</h2>
+      <p class="muted">Crie um código ou entre em um grupo existente.</p>
+    </div>
+
+    <div class="panel">
+      <div class="panel-form">
+        <div class="party-grid">
+
+          <!-- Criar -->
+          <div class="party-card">
+            <h3>Criar festa</h3>
+            <p class="muted">Gera um código de 6 dígitos para compartilhar.</p>
+            <div class="field" style="margin-top:10px;">
+  <label for="partySize">Quantidade de participantes</label>
+  <select id="partySize"></select>
+
+  <div class="muted" style="font-size:12px;margin-top:6px;">
+    Obs.: máximo (hoje: 45 cores).
+  </div>
+</div>
+
+            <button class="btn primary" id="btnCreateParty" type="button">
+              <i data-lucide="plus"></i>
+              Criar Festa
+            </button>
+
+            <div class="party-code-box" id="createdCodeBox" hidden>
+              <div class="party-code-row">
+                <span class="party-code" id="createdCode">000000</span>
+                <button class="btn" id="btnCopyPartyCode" type="button">
+                  <i data-lucide="copy"></i>
+                  Copiar
+                </button>
+              </div>
+              <div class="muted" style="font-size:12px;margin-top:8px;">
+                Envie esse código para os convidados.
+              </div>
+            </div>
+            <div class="party-code-box" id="createdLinkBox" hidden>
+  <div class="party-link-row">
+    <i data-lucide="link"></i>
+    <input id="createdPartyLink" type="text" readonly />
+    <button class="btn" id="btnCopyCreatedLink" type="button">
+      <i data-lucide="copy"></i>
+      Copiar link
+    </button>
+  </div>
+  <div class="muted" style="font-size:12px;margin-top:6px;">
+    Link para compartilhar com os convidados.
+  </div>
+</div>
+
+          </div>
+
+          <!-- Entrar -->
+          <div class="party-card">
+            <h3>Entrar na festa</h3>
+            <p class="muted">Digite o código de 6 dígitos para entrar.</p>
+
+            <div class="party-join">
+              <input id="partyCodeInput" type="text" inputmode="numeric" maxlength="6" placeholder="Ex.: 492817" />
+              <button class="btn primary" id="btnJoinParty" type="button">
+                <i data-lucide="log-in"></i>
+                Entrar
+              </button>
+            </div>
+
+            <div class="party-status" id="partyStatus">Nenhuma festa ativa.</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Dentro da festa -->
+<div class="panel-result" id="partyRoom" hidden>
+  <div class="party-room">
+
+    <div class="party-room-head">
+      <div>
+        <div class="muted" style="font-size:12px;">Você está na festa</div>
+        <div class="party-room-code" id="activePartyCode">000000</div>
+
+        <!-- LINK DA FESTA -->
+        <div class="party-link" id="partyLinkBox" hidden>
+          <div class="party-link-row">
+            <i data-lucide="link"></i>
+            <input id="partyShareLink" type="text" readonly />
+            <button class="btn" id="btnCopyPartyLink" type="button">
+              <i data-lucide="copy"></i>
+              Copiar link
+            </button>
+          </div>
+          <div class="muted" style="font-size:12px;margin-top:6px;">
+            Envie esse link para os convidados entrarem direto.
+          </div>
+        </div>
+      </div>
+
+      <div class="party-room-actions">
+        <button class="btn ghost" id="btnLeaveParty" type="button">
+          <i data-lucide="x"></i>
+          Sair
+        </button>
+      </div>
+    </div>
+
+    <!-- CONTROLES DO SORTEIO (DENTRO DA FESTA) -->
+    <div class="party-draw-panel">
+      <div class="panel-controls" style="border-radius: 18px; border: 1px solid var(--stroke);">
+        <div class="segmented" role="tablist" aria-label="Tipo de sorteio - party">
+          <button class="seg-btn active" type="button" data-party-mode="individual" aria-pressed="true">
+            <i data-lucide="user"></i>
+            Individual
+          </button>
+          <button class="seg-btn" type="button" data-party-mode="dupla" aria-pressed="false">
+            <i data-lucide="users"></i>
+            Dupla
+          </button>
+          <button class="seg-btn" type="button" data-party-mode="casal" aria-pressed="false">
+            <i data-lucide="heart"></i>
+            Casal
+          </button>
+        </div>
+
+        <div class="actions">
+          <button class="btn primary" id="btnDrawPartyColor" type="button">
+            <i data-lucide="dice-6"></i>
+            Gerar minha cor
+          </button>
+        </div>
+      </div>
+
+      <div class="panel-form" style="padding-top:12px;">
+        <div class="fields" id="partyFields">
+          <!-- inputs entram via JS -->
+        </div>
+      </div>
+    </div>
+
+    <div class="party-room-grid">
+      <div class="color-card">
+        <div class="color-swatch" id="partySwatch">
+          <span class="color-hex" id="partyHex">#------</span>
+        </div>
+        <div class="color-name" id="partyColorName">Ainda sem cor</div>
+        <div class="color-for" id="partyMeLabel">Sua cor</div>
+      </div>
+
+      <div class="save-card">
+        <h3>Pessoas na festa (ao vivo)</h3>
+        <p class="muted">Cores não se repetem dentro do grupo.</p>
+
+        <div class="party-list" id="partyList"></div>
+
+        <div class="muted" id="remainingInfo" style="font-size:12px;margin-top:10px;">
+          —
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+
+    </div>
+  </div>
+</section>
+
+
+        <section id="sortear" class="section">
+          <div class="container">
+            <div class="section-head">
+              <h2>Sortear cor</h2>
+              <p class="muted">Escolha o tipo, preencha os nomes e gere a cor.</p>
+            </div>
+
+            <div class="panel">
+              <div class="panel-controls">
+                <div class="segmented" role="tablist" aria-label="Tipo de sorteio">
+                  <button class="seg-btn" type="button" data-mode="individual" aria-pressed="true">
+                    <i data-lucide="user"></i>
+                    Individual
+                  </button>
+                  <button class="seg-btn" type="button" data-mode="dupla" aria-pressed="false">
+                    <i data-lucide="users"></i>
+                    Dupla
+                  </button>
+                  <button class="seg-btn" type="button" data-mode="casal" aria-pressed="false">
+                    <i data-lucide="heart"></i>
+                    Casal
+                  </button>
+                </div>
+
+                <div class="actions">
+                  <button class="btn ghost" id="btnReset" type="button">
+                    <i data-lucide="rotate-ccw"></i>
+                    Limpar
+                  </button>
+                  <button class="btn primary" id="btnGenerate" type="button">
+                    <i data-lucide="dice-6"></i>
+                    Sortear
+                  </button>
+                </div>
+              </div>
+
+              <div class="panel-form">
+                <div class="fields" id="fields">
+                  <!-- inputs entram via JS -->
+                </div>
+              </div>
+
+              <div class="panel-result" id="resultWrap" hidden>
+                <div class="result-grid">
+                  <div class="color-card">
+                    <div class="color-swatch" id="swatch">
+                      <span class="color-hex" id="hexText">#000000</span>
+                    </div>
+                    <div class="color-name" id="colorName">—</div>
+                    <div class="color-for" id="colorFor">—</div>
+                  </div>
+
+                  <div class="save-card">
+                    <h3>Salvar resultado</h3>
+                    <p class="muted">
+                      Isso cria um link para você voltar exatamente aqui, com os nomes e a cor já carregados. Você também pode compartilhar esse link com seus amigos.
+                    </p>
+
+                    <div class="save-actions">
+                      <button class="btn primary" id="btnSave" type="button">
+                        <i data-lucide="save"></i>
+                        Salvar cor
+                      </button>
+
+                      <button class="btn" id="btnCopy" type="button" disabled>
+                        <i data-lucide="copy"></i>
+                        Copiar link
+                      </button>
+                    </div>
+
+                    <div class="link-box" id="linkBox" hidden>
+                      <div class="link-row">
+                        <i data-lucide="link"></i>
+                        <input id="shareLink" type="text" readonly />
+                      </div>
+                      <div class="hint" id="hint">Link pronto ✅</div>
+                    </div>
+
+                    <div class="tips">
+                      <div class="tip">
+                        <i data-lucide="sparkle"></i>
+                        <span>Combine itens da mesma cor pra ficar bem “tema”.</span>
+                      </div>
+                      <div class="tip">
+                        <i data-lucide="camera"></i>
+                        <span>Foto da galera por cor fica animal.</span>
+                      </div>
+                      <div class="tip">
+                        <i data-lucide="music"></i>
+                        <span>Faça playlist “por cor” (ex.: neon / pastel / dark).</span>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- <footer class="footer">
+          <div class="container footer-inner">
+            <span class="muted">© <span id="year"></span> Party with Colors</span>
+            <span class="muted">Feito para sortear e compartilhar 🎨</span>
+          </div>
+        </footer> -->
+
+      </main>
+
+    </div>
+  </div>
+
+  <!-- LUCIDE ICONS -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollSmoother.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/SplitText.min.js"></script>
+
+  <script src="script.js"></script>
+  <script type="module">
+  // Firebase v10+ via CDN (ESM)
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+  import { getAuth, signInAnonymously } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+  import {
+    getFirestore, doc, getDoc, setDoc, updateDoc, onSnapshot,
+    collection, query, orderBy, serverTimestamp, runTransaction
+  } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+  // ✅ COLE AQUI SUA CONFIG do Firebase
+  const firebaseConfig = {
+        apiKey: "AIzaSyA4QCmxY36oyujBCDStHTlty5xUyEw8oh0",
+        authDomain: "pwcs-d533d.firebaseapp.com",
+        projectId: "pwcs-d533d",
+        storageBucket: "pwcs-d533d.firebasestorage.app",
+        messagingSenderId: "95482349055",
+        appId: "1:95482349055:web:142226327e69083d5c53ca"
+    };
+
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+  const db = getFirestore(app);
+
+  // Login anônimo (cada pessoa vira um "usuário" sem precisar cadastrar)
+ try {
+  await signInAnonymously(auth);
+  console.log("Anon auth ok:", auth.currentUser?.uid);
+} catch (e) {
+  console.error("Anon auth erro:", e);
+  alert("Erro no Firebase Auth: " + (e?.code || e?.message || e));
+}
+
+
+  // Disponibiliza pro script.js sem quebrar seu arquivo atual:
+  window.__fb = { db, auth, doc, getDoc, setDoc, updateDoc, onSnapshot, collection, query, orderBy, serverTimestamp, runTransaction };
+</script>
+
+</body>
+</html>
